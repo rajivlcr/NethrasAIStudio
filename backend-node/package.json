@@ -1,0 +1,16 @@
+{
+  "name": "ai-photo-studio-serverless",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "handler.js",
+  "scripts": {
+    "deploy": "serverless deploy"
+  },
+  "dependencies": {
+    "aws-sdk": "^2.1411.0",
+    "node-fetch": "^3.3.2",
+    "replicate": "^1.1.0",
+    "serverless-dotenv-plugin": "^6.0.0",
+    "uuid": "^9.0.0"
+  }
+}
